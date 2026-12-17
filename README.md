@@ -4,7 +4,7 @@ Backend developer interested in fintech, blockchain and digital payment systems.
 
 ## Main Project
 
-GUFO Rainbow Crypto
+GUFO Rainbow 
 
 A digital rewards ecosystem combining:
 
